@@ -8,12 +8,16 @@
 
 同一主体/训练种子有多行相关结果时可提供 cluster 列并加 `--cluster`。此时先按 cluster 求均值，再等权比较各 cluster；统计对象随之改变，不是给相关行假装增加独立样本数。小样本区间可能不稳定，本工具不处理多重比较、层次交叉抽样或可选停止。
 
+## 量化模型多答对一题，平均准确率怎么还降了？
+
+[八道合成题的完整推导和复现命令](docs/quantization.md#量化后准确率提高了吗)展示了同一批结果的两种算法。按题平均上升 12.50 个百分点，按任务平均下降 8.33 个百分点。下载仓库后，用 Python 即可复算。
+
 ## 安装与测试
 
 需要 Python 3.10+，无第三方运行依赖。目前未发布到 PyPI，请从源码安装：
 
 ```bash
-git clone https://github.com/FertayLageeze/paired-eval.git
+git clone https://github.com/Yongjian-Wang6/paired-eval.git
 cd paired-eval
 python -m pip install .
 python -m unittest discover -s tests -v

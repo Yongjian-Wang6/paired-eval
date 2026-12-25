@@ -16,8 +16,8 @@ dependencies = []
 paired-eval = "paired_eval.cli:main"
 
 [project.urls]
-Repository = "https://github.com/FertayLageeze/paired-eval"
-Issues = "https://github.com/FertayLageeze/paired-eval/issues"
+Repository = "https://github.com/Yongjian-Wang6/paired-eval"
+Issues = "https://github.com/Yongjian-Wang6/paired-eval/issues"
 
 [tool.setuptools.packages.find]
 include = ["paired_eval*"]

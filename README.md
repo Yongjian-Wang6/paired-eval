@@ -2,12 +2,15 @@
 
 ![Project overview](docs/overview.svg)
 
-[![Tests](https://github.com/FertayLageeze/paired-eval/actions/workflows/tests.yml/badge.svg)](https://github.com/FertayLageeze/paired-eval/actions/workflows/tests.yml)
+[![Tests](https://github.com/Yongjian-Wang6/paired-eval/actions/workflows/tests.yml/badge.svg)](https://github.com/Yongjian-Wang6/paired-eval/actions/workflows/tests.yml)
 [中文说明](README.zh-CN.md) · [Methods and limitations](docs/METHODS.md) · [Example output](examples/report.json)
 
 Compare two systems without losing the identity of paired experimental units.
 
 A dependency-free reporting CLI for **one planned comparison** between two systems. It strictly aligns unit IDs, reports an effect and an approximate interval, and refuses duplicate or missing pairs. Optional cluster aggregation prevents repeated rows from being counted as independent experimental units.
+
+**[A quantization example you can run in one minute](docs/quantization.md)**
+Eight synthetic questions, two tasks, two answers. The quantized model gains 12.50 percentage points per question and loses 8.33 points when tasks count equally. Reproduce both from the same CSV with Python alone.
 
 ## Why use it
 
@@ -18,7 +21,7 @@ Your baseline and candidate CSV files often have different row ordering, missing
 Python 3.10+. Install from source (this package has not been published to PyPI):
 
 ```bash
-git clone https://github.com/FertayLageeze/paired-eval.git
+git clone https://github.com/Yongjian-Wang6/paired-eval.git
 cd paired-eval
 python -m pip install .
 ```
@@ -67,11 +70,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The runtime has no third-party dependenc
 
 If this software supports your work, cite [CITATION.cff](CITATION.cff) and record the exact commit.
 This is version 0.1.0 of research software, not an associated peer-reviewed paper. No DOI has been assigned.
-MIT license. Maintainer: [Yongjian Wang](https://github.com/FertayLageeze).
+MIT license. Maintainer: [Yongjian Wang](https://github.com/Yongjian-Wang6).
 
 ## Related tools in this collection
 
-- [split-leakage-audit](https://github.com/FertayLageeze/split-leakage-audit): audit declared dataset splits.
-- [paired-eval](https://github.com/FertayLageeze/paired-eval): compare paired outcomes.
-- [selective-risk-audit](https://github.com/FertayLageeze/selective-risk-audit): inspect abstention trade-offs.
-- [paper-evidence-audit](https://github.com/FertayLageeze/paper-evidence-audit): connect claims to files.
+- [split-leakage-audit](https://github.com/Yongjian-Wang6/split-leakage-audit): audit declared dataset splits.
+- [selective-risk-audit](https://github.com/Yongjian-Wang6/selective-risk-audit): inspect abstention trade-offs.
+- [paper-evidence-audit](https://github.com/Yongjian-Wang6/paper-evidence-audit): connect claims to files.

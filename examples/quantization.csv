@@ -1,0 +1,17 @@
+unit,model,score,cluster
+a1,reference,0,task-a
+a1,quantized,1,task-a
+a2,reference,0,task-a
+a2,quantized,1,task-a
+a3,reference,1,task-a
+a3,quantized,1,task-a
+a4,reference,1,task-a
+a4,quantized,1,task-a
+a5,reference,1,task-a
+a5,quantized,1,task-a
+a6,reference,0,task-a
+a6,quantized,0,task-a
+b1,reference,1,task-b
+b1,quantized,0,task-b
+b2,reference,1,task-b
+b2,quantized,1,task-b
